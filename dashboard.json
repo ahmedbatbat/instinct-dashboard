@@ -1,1 +1,634 @@
-{ }
+{
+ "schema": 3,
+ "updated_at": "2026-12-07T01:50:00+02:00",
+ "appName": "Instinct",
+ "tagline": "كل شغلك في مكان واحد",
+ "stats": [
+  {
+   "label": "متابعين",
+   "value": "21"
+  },
+  {
+   "label": "بوستات على الجريد",
+   "value": "17"
+  },
+  {
+   "label": "مشاريع",
+   "value": "10"
+  },
+  {
+   "label": "أيام من أول يوم",
+   "value": "7"
+  }
+ ],
+ "filters": [
+  {
+   "id": "all",
+   "label": "الكل"
+  },
+  {
+   "id": "running",
+   "label": "شغال"
+  },
+  {
+   "id": "waiting",
+   "label": "مستني منك"
+  },
+  {
+   "id": "done",
+   "label": "خلص"
+  }
+ ],
+ "sections": [
+  {
+   "id": "apps",
+   "title": "التطبيقات والمواقع اللي بنيتها",
+   "groupOrder": [
+    "شغال دلوقتي",
+    "مستني منك",
+    "خلص واتسلّم"
+   ],
+   "items": [
+    {
+     "id": "reemy",
+     "title": "نظام Reemy Space الكامل",
+     "desc": "أكاديمية وحضانة: طلاب، كورسات، حضور، مدفوعات، مدرسين، فلوس، تقارير. تحت البناء.",
+     "date": "شغال عليه",
+     "status": "running",
+     "group": "شغال دلوقتي",
+     "progress": 45,
+     "icon": "users",
+     "image": "assets/img/reemy.jpg"
+    },
+    {
+     "id": "plant",
+     "title": "تطبيق أمراض النبات — مع مريم",
+     "desc": "تطبيق بيشخّص أمراض النبات من صورة. اتبنى مع مريم.",
+     "date": "6 ديسمبر",
+     "status": "running",
+     "group": "شغال دلوقتي",
+     "progress": 60,
+     "icon": "leaf",
+     "image": "assets/img/plant.jpg"
+    },
+    {
+     "id": "dashboard",
+     "title": "Instinct Dashboard",
+     "desc": "التطبيق اللي في إيدك ده. بيعرض كل شغلك في مكان واحد.",
+     "date": "7 ديسمبر",
+     "status": "running",
+     "group": "شغال دلوقتي",
+     "progress": 70,
+     "icon": "phone",
+     "image": "assets/img/dashboard.jpg"
+    },
+    {
+     "id": "booking-full",
+     "title": "حجز ومتابعة — النسخة الكاملة",
+     "desc": "النسخة الحقيقية: تسجيل دخول، أدوار، حجز بمنع التكرار، عملاء، متابعة، تقارير. واقفة على الباسورد بتاعك.",
+     "date": "3 ديسمبر",
+     "status": "waiting",
+     "group": "مستني منك",
+     "links": [
+      {
+       "label": "افتح النسخة الكاملة",
+       "href": "https://booking-followup.netlify.app"
+      }
+     ],
+     "steps": [
+      {
+       "t": "افتح اللينك واعمل باسورد"
+      },
+      {
+       "t": "ادخل بلوحة المالك"
+      },
+      {
+       "t": "جرّب حجز مريض من الأول"
+      }
+     ],
+     "icon": "lock",
+     "image": "assets/img/booking-full.jpg"
+    },
+    {
+     "id": "booking-demo",
+     "title": "حجز ومتابعة — الديمو",
+     "desc": "نظام حجز ومتابعة للعيادات الصغيرة اللي شغالة واتساب وورق. ديمو شغال ببيانات تجريبية.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "links": [
+      {
+       "label": "افتح الديمو",
+       "href": "https://booking-followup-demo.vercel.app/"
+      }
+     ],
+     "icon": "calendar",
+     "image": "assets/img/booking-demo.jpg"
+    },
+    {
+     "id": "edara",
+     "title": "إدارة مالية",
+     "desc": "نظام إدارة مالية كامل: تحصيل، مصروف، قفلة خزنة، فرق، تقارير. بتبيعه لكل عميل لوحده.",
+     "date": "1 ديسمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "links": [
+      {
+       "label": "افتح الديمو",
+       "href": "https://financial-management-demo.ahmeddalida401.chatgpt.site/"
+      }
+     ],
+     "icon": "chart",
+     "image": "assets/img/edara.jpg"
+    },
+    {
+     "id": "qaflet",
+     "title": "قفلة الخزنة — Reemy Space",
+     "desc": "النظام اللي شغال فعلاً في Reemy Space من سبتمبر. قفلة الخزنة اليومية.",
+     "date": "شغال من سبتمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "links": [
+      {
+       "label": "افتح النظام",
+       "href": "https://reemy-space-daily-cash-close.ahmeddalida401.chatgpt.site/"
+      }
+     ],
+     "icon": "money",
+     "image": "assets/img/qaflet.jpg"
+    },
+    {
+     "id": "crystala",
+     "title": "Crystala — ريديزاين",
+     "desc": "ديمو ريديزاين للموقع: إسبريسو وذهبي، تفاعل 3D، سلة وشراء شغال.",
+     "date": "1 ديسمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "links": [
+      {
+       "label": "افتح الديمو",
+       "href": "https://crystala-fragrances-demo.ahmeddalida401.chatgpt.site"
+      }
+     ],
+     "icon": "sparkle",
+     "image": "assets/img/crystala.jpg"
+    },
+    {
+     "id": "shatby",
+     "title": "Shatby Study",
+     "desc": "تطبيق أولى زراعة شبين: 7 مواد، ملازم، جدول، تذكيرات. نزل على موبايلك وخلص.",
+     "date": "7 ديسمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "progress": 100,
+     "links": [
+      {
+       "label": "نزّل الإصدار",
+       "href": "https://github.com/ahmedbatbat/shatby-study/releases/download/v0.5.2/Shatby-Study-0.5.2.apk"
+      }
+     ],
+     "steps": [
+      {
+       "t": "فتح التطبيق"
+      },
+      {
+       "t": "المواد السبعة"
+      },
+      {
+       "t": "الملازم من درايف"
+      },
+      {
+       "t": "الجدول"
+      },
+      {
+       "t": "التذكيرات"
+      }
+     ],
+     "icon": "book",
+     "image": "assets/img/shatby.jpg"
+    },
+    {
+     "id": "portfolio",
+     "title": "موقع البورتفوليو",
+     "desc": "موقعك الشخصي على Lovable.",
+     "date": "1 ديسمبر",
+     "status": "done",
+     "group": "خلص واتسلّم",
+     "links": [
+      {
+       "label": "افتح الموقع",
+       "href": "https://ahmedbuilds.lovable.app"
+      }
+     ],
+     "icon": "globe",
+     "image": "assets/img/portfolio.jpg"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "title": "الانستجرام والفيسبوك",
+   "groupOrder": [
+    "ريلز",
+    "كاروسيل",
+    "ستوري",
+    "صفحة الفيسبوك",
+    "اللي اتشال"
+   ],
+   "items": [
+    {
+     "id": "ig03",
+     "title": "الإكسل مش غلطتك",
+     "desc": "الإكسل مش غلطتك، بس هو مش سيستم.",
+     "date": "2 ديسمبر · 8:29 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgdM3fyhzbn/"
+      }
+     ],
+     "icon": "chart",
+     "image": "assets/img/ig03.jpg"
+    },
+    {
+     "id": "ig04",
+     "title": "الشغل مش لازم يغرق",
+     "desc": "شغلك مش المفروض يغرق في شيتات وملاحظات ورسايل واتساب.",
+     "date": "2 ديسمبر · 9:12 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgdRz2khrBT/"
+      }
+     ],
+     "icon": "doc",
+     "image": "assets/img/ig04.jpg"
+    },
+    {
+     "id": "ig05",
+     "title": "11 بالليل و47 رسالة",
+     "desc": "11 بالليل، 47 رسالة متقريتش، والتطبيق ما اتفتحش.",
+     "date": "2 ديسمبر · 9:34 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgdUSYmBo4C/"
+      }
+     ],
+     "icon": "phone",
+     "image": "assets/img/ig05.jpg"
+    },
+    {
+     "id": "ig06",
+     "title": "أنا مش بعمل مواقع",
+     "desc": "أنا مش بعمل مواقع، أنا بعمل أنظمة.",
+     "date": "2 ديسمبر · 10:23 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgdZ6uBBQhh/"
+      }
+     ],
+     "icon": "pen",
+     "image": "assets/img/ig06.jpg"
+    },
+    {
+     "id": "ig08",
+     "title": "3 أوردرات ضاعت",
+     "desc": "3 أوردرات ضاعوا قبل الغدا.",
+     "date": "3 ديسمبر · 8:38 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/Dgfyp_th2IJ/"
+      }
+     ],
+     "icon": "flag",
+     "image": "assets/img/ig08.jpg"
+    },
+    {
+     "id": "ig10",
+     "title": "الورق بيكلفك كام",
+     "desc": "الورق بيكلف المحل كام في السنة. 20 أوردر في اليوم على ورق يعني حوالي 7,300 أوردر في السنة.",
+     "date": "4 ديسمبر · 8:37 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgiXWUfBPwD/"
+      }
+     ],
+     "icon": "money",
+     "image": "assets/img/ig10.jpg"
+    },
+    {
+     "id": "ig12",
+     "title": "من الورق للنظام",
+     "desc": "من الورق للنظام. نفس الشغل، بس مفيش أجندة ورق تتوه ولا ميعاد بيتنسى.",
+     "date": "6 ديسمبر · 5:47 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgnNdWfhnlX/"
+      }
+     ],
+     "icon": "image",
+     "image": "assets/img/ig12.jpg"
+    },
+    {
+     "id": "ig13",
+     "title": "5 مراحل في يوم أي عيادة",
+     "desc": "خمس مراحل بيمر بيها يوم أي حد شغال في عيادة.",
+     "date": "6 ديسمبر · 8:46 م",
+     "status": "done",
+     "group": "ريلز",
+     "tag": "ريل",
+     "links": [
+      {
+       "label": "افتح الريل",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/reel/DgniAUEB4vt/"
+      }
+     ],
+     "icon": "check",
+     "image": "assets/img/ig13.jpg"
+    },
+    {
+     "id": "ig01",
+     "title": "5 تابات",
+     "desc": "شغلك مش المفروض يبقى عايش في 5 تابات. ببني أنظمة ولوحات بتجمع كل حاجة في مكان واحد.",
+     "date": "1 ديسمبر · 11:21 م",
+     "status": "done",
+     "group": "كاروسيل",
+     "tag": "كاروسيل",
+     "links": [
+      {
+       "label": "افتح البوست",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/p/Dga7uiaG5Ka/"
+      }
+     ],
+     "icon": "layers",
+     "image": "assets/img/ig01.jpg"
+    },
+    {
+     "id": "ig02",
+     "title": "5 مراحل لكل أوردر",
+     "desc": "كل أوردر بيمر بـ5 مراحل، وأغلب الناس بتشيل الخمسة في دماغها.",
+     "date": "2 ديسمبر · 4:01 م",
+     "status": "done",
+     "group": "كاروسيل",
+     "tag": "كاروسيل",
+     "links": [
+      {
+       "label": "افتح البوست",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/p/DgcuHnakdYZ/"
+      }
+     ],
+     "icon": "target",
+     "image": "assets/img/ig02.jpg"
+    },
+    {
+     "id": "ig07",
+     "title": "40 ساعة في 3 دقايق",
+     "desc": "40 ساعة تقارير كل أسبوع، مقابل 3 دقايق.",
+     "date": "3 ديسمبر · 3:54 م",
+     "status": "done",
+     "group": "كاروسيل",
+     "tag": "كاروسيل",
+     "links": [
+      {
+       "label": "افتح البوست",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/p/DgfSLOTEVix/"
+      }
+     ],
+     "icon": "clock",
+     "image": "assets/img/ig07.jpg"
+    },
+    {
+     "id": "ig09",
+     "title": "8 ساعات في الأسبوع",
+     "desc": "محل صغير، 8 ساعات في الأسبوع بيتنقل أوردرات. 8 × 52 = 416 ساعة في السنة.",
+     "date": "4 ديسمبر · 3:55 م",
+     "status": "done",
+     "group": "كاروسيل",
+     "tag": "كاروسيل",
+     "links": [
+      {
+       "label": "افتح البوست",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/p/Dgh3HAdkZgD/"
+      }
+     ],
+     "icon": "gear",
+     "image": "assets/img/ig09.jpg"
+    },
+    {
+     "id": "ig11",
+     "title": "3 حاجات بتضيع في العيادة",
+     "desc": "تلات حاجات بتضيع منك كل يوم في العيادة: ميعاد بيتنسى، عميل عايز يأجل ومحدش عارف هو فين، وآخر اليوم الحساب مش مظبوط.",
+     "date": "6 ديسمبر · 3:56 م",
+     "status": "done",
+     "group": "كاروسيل",
+     "tag": "كاروسيل",
+     "links": [
+      {
+       "label": "افتح البوست",
+       "href": "https://www.instagram.com/ahmed_hamdy_builds/p/DgnA1ffm6Of/"
+      }
+     ],
+     "icon": "calendar",
+     "image": "assets/img/ig11.jpg"
+    },
+    {
+     "id": "ig15",
+     "title": "ستوري",
+     "desc": "تيزر لريل 47 رسالة، على الانستجرام والصفحة.",
+     "date": "2 ديسمبر · 6:53 ص",
+     "status": "done",
+     "group": "ستوري",
+     "tag": "ستوري",
+     "icon": "film",
+     "image": "assets/img/ig15.jpg"
+    },
+    {
+     "id": "fb",
+     "title": "صفحة flowbyahmed",
+     "desc": "11 منشور وريل منقولين من الانستجرام، آخرهم 4 ديسمبر. الفيسبوك الشخصي مقفول تماماً.",
+     "date": "2–4 ديسمبر",
+     "status": "done",
+     "group": "صفحة الفيسبوك",
+     "tag": "فيسبوك",
+     "icon": "globe",
+     "image": "assets/img/fb.jpg"
+    },
+    {
+     "id": "ig14",
+     "title": "5 ريلز اتشالوا",
+     "desc": "اتحذفوا يوم 2 ديسمبر لأن الشكل أو الطول مش مظبوط. منهم أول ريل برومو، ونسخة تانية، وإكسبلينر دقيقتين.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "اللي اتشال",
+     "tag": "محذوف",
+     "icon": "trash",
+     "image": "assets/img/ig14.jpg"
+    }
+   ]
+  },
+  {
+   "id": "clients",
+   "title": "العملاء والتسويق",
+   "groupOrder": [
+    "مستني منك",
+    "خلص"
+   ],
+   "items": [
+    {
+     "id": "dr-islam",
+     "title": "رسالة د. إسلام الحلواني",
+     "desc": "درافت أول رسالة لعيادة جلدية في جليم. جاهزة ومستنية إرسالك من رقمك.",
+     "date": "3 ديسمبر",
+     "status": "waiting",
+     "group": "مستني منك",
+     "icon": "mail",
+     "image": "assets/img/dr-islam.jpg"
+    },
+    {
+     "id": "prospects",
+     "title": "7 عملاء محتملين في إسكندرية",
+     "desc": "قايمة أولية بعملاء محتملين وطريقة الوصول لكل واحد.",
+     "date": "1 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "icon": "users",
+     "image": "assets/img/prospects.jpg"
+    },
+    {
+     "id": "clinics",
+     "title": "التحول للعيادات الصغيرة",
+     "desc": "سيبنا المراكز الكبيرة والكاشير، وركزنا على عيادات صغيرة شغالة واتساب وورق.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "icon": "target",
+     "image": "assets/img/clinics.jpg"
+    },
+    {
+     "id": "deck",
+     "title": "ديك التسويق",
+     "desc": "8 سلايدات بالديمو والـ QR. نسختين: بأسعار ومن غير أسعار.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "steps": [
+      {
+       "t": "النسخة اللي من غير سعر هي الافتراضية"
+      },
+      {
+       "t": "النسخة بأسعار لما يسأل"
+      }
+     ],
+     "icon": "doc",
+     "image": "assets/img/deck.jpg"
+    },
+    {
+     "id": "price",
+     "title": "التسعير",
+     "desc": "4,000 جنيه، مقدم 2,500، تسليم 15 يوم.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "icon": "tag",
+     "image": "assets/img/price.jpg"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "الخطة والفلوس",
+   "groupOrder": [
+    "مستني منك"
+   ],
+   "items": [
+    {
+     "id": "moneyplan",
+     "title": "خطة الفلوس لحد 2027",
+     "desc": "خطة دخل من الخدمات: عميلين Business كأساس.",
+     "date": "2 ديسمبر",
+     "status": "waiting",
+     "group": "مستني منك",
+     "icon": "money",
+     "image": "assets/img/moneyplan.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "الأدوات والقرارات",
+   "groupOrder": [
+    "شغال",
+    "مستني منك",
+    "خلص"
+   ],
+   "items": [
+    {
+     "id": "chatgpt-watch",
+     "title": "متابعة ChatGPT",
+     "desc": "بنسأل كل يوم لو نزل عرض تجربة مجانية. لسه مفيش.",
+     "date": "يومي",
+     "status": "running",
+     "group": "شغال",
+     "icon": "search",
+     "image": "assets/img/chatgpt-watch.jpg"
+    },
+    {
+     "id": "youtube",
+     "title": "قناة يوتيوب",
+     "desc": "القناة اتفتحت. الصورة المصغرة واقفة على تحقق من تليفونك.",
+     "date": "6 ديسمبر",
+     "status": "waiting",
+     "group": "مستني منك",
+     "icon": "play",
+     "image": "assets/img/youtube.jpg"
+    },
+    {
+     "id": "tools-connected",
+     "title": "الأدوات المربوطة",
+     "desc": "Gemini وCanva وClaude وChatGPT وCapCut وMuse.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "icon": "link",
+     "image": "assets/img/tools-connected.jpg"
+    },
+    {
+     "id": "facebook-acc",
+     "title": "الفيسبوك",
+     "desc": "الصفحة مربوطة بالانستجرام. الفيسبوك الشخصي مقفول تماماً.",
+     "date": "2 ديسمبر",
+     "status": "done",
+     "group": "خلص",
+     "icon": "globe",
+     "image": "assets/img/facebook-acc.jpg"
+    }
+   ]
+  }
+ ]
+}
