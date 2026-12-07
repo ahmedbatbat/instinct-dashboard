@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-07T07:15:00+02:00",
+ "updated_at": "2026-12-07T08:43:00+02:00",
  "appName": "Instinct",
  "tagline": "كل شغلك في مكان واحد",
  "stats": [
@@ -518,26 +518,6 @@
     "خلص"
    ],
    "items": [
-    {
-     "id": "dr-islam",
-     "title": "رسالة د. إسلام الحلواني",
-     "desc": "درافت أول رسالة لعيادة جلدية في جليم. جاهزة ومستنية إرسالك من رقمك.",
-     "date": "3 ديسمبر",
-     "status": "waiting",
-     "group": "مستني منك",
-     "icon": "mail",
-     "image": "assets/img/dr-islam.jpg"
-    },
-    {
-     "id": "prospects",
-     "title": "7 عملاء محتملين في إسكندرية",
-     "desc": "قايمة أولية بعملاء محتملين وطريقة الوصول لكل واحد.",
-     "date": "1 ديسمبر",
-     "status": "done",
-     "group": "خلص",
-     "icon": "users",
-     "image": "assets/img/prospects.jpg"
-    },
     {
      "id": "clinics",
      "title": "التحول للعيادات الصغيرة",
