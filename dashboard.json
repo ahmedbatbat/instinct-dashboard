@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated_at": "2026-12-07T02:10:00+02:00",
+  "updated_at": "2026-12-07T02:19:00+02:00",
   "appName": "Instinct",
   "tagline": "كل شغلك في مكان واحد",
   "stats": [
@@ -14,7 +14,7 @@
     },
     {
       "label": "مشاريع",
-      "value": "11"
+      "value": "10"
     },
     {
       "label": "أيام من أول يوم",
@@ -49,17 +49,6 @@
         "خلص واتسلّم"
       ],
       "items": [
-        {
-          "id": "newapp",
-          "title": "تطبيق جديد — بندور على فكرة",
-          "desc": "بندور على فكرة تطبيق جديد يستاهل يتبني، ونشوف السوق والفرصة قبل ما نبدأ.",
-          "date": "7 ديسمبر",
-          "status": "running",
-          "group": "شغال دلوقتي",
-          "progress": 10,
-          "icon": "sparkle",
-          "image": "https://raw.githubusercontent.com/ahmedbatbat/instinct-dashboard/main/assets/img/newapp.jpg"
-        },
         {
           "id": "reemy",
           "title": "نظام Reemy Space الكامل",
