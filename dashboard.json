@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-22T22:33:22+02:00",
+ "updated_at": "2026-12-23T22:18:25+02:00",
  "appName": "Instinct",
  "tagline": "كل شغلك في مكان واحد",
  "stats": [
@@ -654,8 +654,14 @@
        "href": "https://www.youtube.com/shorts/fs20orF5PFo"
       }
      ],
+     "next": "مراجعة القناة في 5 يناير؛ التحقق من الهاتف للصورة المصغرة لسه محتاج منك.",
      "icon": "play",
-     "image": "assets/img/youtube.jpg"
+     "image": "assets/img/youtube.jpg",
+     "steps": [
+      {
+       "t": "23 ديسمبر: راجعت حالة المتابعة وأجلت المراجعة إلى 5 يناير."
+      }
+     ]
     },
     {
      "id": "tools-connected",
